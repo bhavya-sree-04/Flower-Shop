@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-gray-800 bg-cream-50;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-500 text-white rounded-full font-medium
+           hover:bg-primary-600 transition-all duration-300
+           hover:shadow-lg hover:shadow-primary-500/30
+           active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 border-2 border-primary-500 text-primary-600 rounded-full font-medium
+           hover:bg-primary-50 transition-all duration-300 active:scale-95;
+  }
+
+  .btn-accent {
+    @apply px-6 py-3 bg-lavender-400 text-white rounded-full font-medium
+           hover:bg-lavender-500 transition-all duration-300
+           hover:shadow-lg hover:shadow-lavender-400/30
+           active:scale-95;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm hover:shadow-xl
+           transition-all duration-300 overflow-hidden;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-gray-200
+           focus:border-primary-400 focus:ring-2 focus:ring-primary-100
+           outline-none transition-all duration-200;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-500 to-lavender-500 bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, #fdf2f8 0%, #faf5ff 50%, #fef9c3 100%);
+  }
+
+  .bg-gradient-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fdf2f8 100%);
+  }
+}
